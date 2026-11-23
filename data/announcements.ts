@@ -16,7 +16,7 @@ export const announcements: Announcements = [
   //   linkUrl: "https://admissions.iitmz.ac.in/mtechdsai",
   // },
   {
-    activeTill: "2026-11-01",
+    activeTill: "2026-12-31",
     content: "Interested in IIT Madras Zanzibar?",
     linkText: "Connect with us",
     linkUrl: "https://ge.iitm.ac.in/forms/iitmz-enquiry-form",

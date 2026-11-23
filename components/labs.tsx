@@ -150,7 +150,7 @@ export default function LabsComp() {
                 <span className={styles.metaDivider} />
                 <Link
                   prefetch={false}
-                  href="/Research Assistant (RA) _ IIT Madras Zanzibar.pdf"
+                  href="/Research-Assistant-(RA) _ IIT Madras Zanzibar.pdf"
                   className={styles.secondaryLink}
                 >
                   We&apos;re Hiring

@@ -136,7 +136,9 @@ export default function LabsComp() {
                 Intelligent Systems for Health, Inference, and Global
                 Technology{" "}
               </h3>
-              <div className={styles.cardMeta}>
+              <div
+                className={`${styles.cardMeta} ${styles.certButtonsContainer}`}
+              >
                 <Link
                   prefetch={false}
                   href="https://sites.google.com/view/hansat/home"
@@ -144,6 +146,14 @@ export default function LabsComp() {
                   target="_blank"
                 >
                   Visit INSIGHT Lab
+                </Link>
+                <span className={styles.metaDivider} />
+                <Link
+                  prefetch={false}
+                  href="/Research Assistant (RA) _ IIT Madras Zanzibar.pdf"
+                  className={styles.secondaryLink}
+                >
+                  We&apos;re Hiring
                 </Link>
               </div>
             </div>

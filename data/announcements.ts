@@ -16,6 +16,12 @@ export const announcements: Announcements = [
   //   linkUrl: "https://admissions.iitmz.ac.in/mtechdsai",
   // },
   {
+    activeTill: "2026-11-28",
+    content: "Hiring Announcement: Research Assistant (RA) Position at IIT Madras Zanzibar",
+    linkText: "Apply Now!",
+    linkUrl: "https://forms.gle/Bnrr9XjESP3DqWy1A",
+  },
+  {
     activeTill: "2026-12-31",
     content: "Interested in IIT Madras Zanzibar?",
     linkText: "Connect with us",

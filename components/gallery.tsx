@@ -8,6 +8,15 @@ export default function Gallery() {
       <Slider slidesToShow={4}>
         <div className={styles.item}>
           <Img
+            src="/kantaria-signing-ceremony.jpeg"
+            width={260}
+            height={290}
+            style={{ objectFit: "cover" }}
+            alt="Image of human and machine"
+          />
+        </div>
+        <div className={styles.item}>
+          <Img
             src="/63-convocation.jpeg"
             width={260}
             height={290}

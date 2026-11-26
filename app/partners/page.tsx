@@ -688,6 +688,15 @@ export default function PartnersPage() {
             />
             <p>Indian Institute of Technology Bombay (IITB)</p>
           </div>
+          <div className={styles.card}>
+            <Img
+              src="/logos/Katic-Logo.png"
+              alt="Kantaria"
+              width={300}
+              height={180}
+            />
+            <p>Kantaria Agricultural Technology & Innovation Center</p>
+          </div>
         </div>
 
         <div className={styles.sectionTitle}>

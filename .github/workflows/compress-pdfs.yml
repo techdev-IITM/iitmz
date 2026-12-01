@@ -11,9 +11,9 @@ on:
   workflow_dispatch:
     inputs:
       files:
-        description: "Space-free path(s) or a glob, e.g. public/*.pdf"
+        description: "Space-free path(s) or a glob, e.g. public/**/*.pdf"
         required: true
-        default: "public/*.pdf"
+        default: "public/**/*.pdf"
 
 permissions:
   contents: write
@@ -37,10 +37,15 @@ jobs:
           FILES_INPUT: ${{ inputs.files }}
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            shopt -s nullglob
+            shopt -s nullglob globstar
             # unquoted on purpose so the glob expands
-            # shellcheck disable=SC2086
-            printf '%s\0' $FILES_INPUT > "$RUNNER_TEMP/changed.txt"
+            # shellcheck disable=SC2206
+            files=( $FILES_INPUT )
+            if [ ${#files[@]} -gt 0 ]; then
+              printf '%s\0' "${files[@]}" > "$RUNNER_TEMP/changed.txt"
+            else
+              : > "$RUNNER_TEMP/changed.txt"
+            fi
           else
             before="${{ github.event.before }}"
             if [ "$before" = "0000000000000000000000000000000000000000" ]; then
